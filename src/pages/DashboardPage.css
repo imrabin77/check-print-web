@@ -1,0 +1,9 @@
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin-bottom: 32px; }
+.stat-card { background: var(--bg-card); border: 1px solid var(--border-primary); border-radius: var(--radius-lg); padding: 22px; }
+.stat-icon { width: 40px; height: 40px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
+.stat-blue .stat-icon { background: rgba(59,130,246,0.12); color: var(--accent-blue); }
+.stat-yellow .stat-icon { background: var(--accent-yellow-bg); color: var(--accent-yellow); }
+.stat-green .stat-icon { background: var(--accent-green-bg); color: var(--accent-green); }
+.stat-purple .stat-icon { background: rgba(139,92,246,0.12); color: var(--accent-purple); }
+.stat-value { font-size: 1.8rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1; margin-bottom: 4px; }
+.stat-label { font-size: 0.85rem; color: var(--text-secondary); }
